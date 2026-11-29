@@ -12,4 +12,10 @@ func main() {
 	// two
 	fmt.Println(GOQuestionTwo([]int{0, 1, 0}, 1000, 1010))
 	fmt.Println(GOQuestionTwo([]int{0, 1, 0}, 1259, 2601))
+
+	// three
+
+	fmt.Println(GOQuestionthree([]int{1, 2}, []int{1, 3}))
+	fmt.Println(GOQuestionthree([]int{1, 2, 2}, []int{1, 2, 4}))
+
 }
