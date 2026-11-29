@@ -21,4 +21,9 @@ func main() {
 	// four
 	fmt.Println(GOQuestionFour(1223334))
 
+	// five
+
+	fmt.Println(GOquestionFive(1, 2, 3, 4))
+	fmt.Println(GOquestionFive(1, 2, 3, 4, 5))
+
 }
